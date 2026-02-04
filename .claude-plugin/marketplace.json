@@ -1,0 +1,19 @@
+{
+  "name": "taskleef-marketplace",
+  "owner": {
+    "name": "Taskleef",
+    "email": "support@taskleef.com"
+  },
+  "metadata": {
+    "description": "Official Taskleef plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "taskleef",
+      "source": "./",
+      "description": "Task management with Taskleef - natural language todos, tags, and kanban boards",
+      "version": "1.0.0",
+      "author": {"name": "Taskleef"}
+    }
+  ]
+}

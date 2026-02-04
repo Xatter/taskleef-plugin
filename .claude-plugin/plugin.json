@@ -1,0 +1,15 @@
+{
+  "name": "taskleef",
+  "description": "Task management with Taskleef - natural language todos, tags, and kanban boards",
+  "version": "1.0.0",
+  "author": {
+    "name": "Taskleef",
+    "email": "support@taskleef.com"
+  },
+  "homepage": "https://taskleef.com",
+  "repository": "https://github.com/xatter/taskleef-plugin",
+  "license": "MIT",
+  "keywords": ["todo", "tasks", "productivity", "kanban", "gtd"],
+  "mcpServers": "../.mcp.json",
+  "skills": "../skills/"
+}

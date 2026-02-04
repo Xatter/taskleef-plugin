@@ -1,0 +1,9 @@
+{
+  "taskleef": {
+    "type": "sse",
+    "url": "https://taskleef.com/mcp/sse",
+    "headers": {
+      "X-API-Key": "${TASKLEEF_API_KEY}"
+    }
+  }
+}
