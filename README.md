@@ -11,28 +11,26 @@ Official Claude Code plugin for [Taskleef](https://taskleef.com) - task manageme
 
 ## Installation
 
-### 1. Get your API key
-
-1. Log in to [taskleef.com](https://taskleef.com)
-2. Go to **Settings > API Keys**
-3. Create a new API key and copy it
-
-### 2. Set your API key
+### 1. Install the plugin
 
 ```bash
-# Add to your shell profile (~/.zshrc, ~/.bashrc, etc.)
-export TASKLEEF_API_KEY="your-api-key-here"
+/plugin marketplace add Xatter/taskleef-plugin
+/plugin install taskleef@Xatter/taskleef-plugin
 ```
 
-### 3. Install the plugin
+### 2. Run setup
 
 ```bash
-# Add the marketplace
-/plugin marketplace add xatter/taskleef-plugin
-
-# Install the plugin
-/plugin install taskleef@xatter/taskleef-plugin
+/taskleef:setup
 ```
+
+This will prompt you for your API key and configure the connection to taskleef.com.
+
+**Don't have an API key?** Get one at [taskleef.com/settings/api-keys](https://taskleef.com/settings/api-keys)
+
+### 3. Restart Claude Code
+
+After setup, restart Claude Code for the MCP server to connect.
 
 ## Usage
 
@@ -56,13 +54,31 @@ Once installed, Claude can help you manage tasks:
 | `delete_todo` | Permanently delete a task |
 | `get_inbox` | Get tasks not on any board |
 
-## Manual MCP Configuration
+## Commands
 
-If you prefer manual setup without the plugin:
+| Command | Description |
+|---------|-------------|
+| `/taskleef:setup` | Configure your API key |
+
+## Manual Setup (Alternative)
+
+If you prefer not to use the plugin's setup command:
 
 ```bash
 claude mcp add --transport sse taskleef https://taskleef.com/mcp/sse -H "X-API-Key: YOUR_API_KEY"
 ```
+
+## Troubleshooting
+
+**"taskleef" MCP server already exists**
+```bash
+claude mcp remove taskleef
+/taskleef:setup
+```
+
+**Tasks not loading**
+- Verify your API key is correct at taskleef.com/settings/api-keys
+- Restart Claude Code after setup
 
 ## License
 
